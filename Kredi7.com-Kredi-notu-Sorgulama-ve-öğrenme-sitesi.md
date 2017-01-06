@@ -1,0 +1,5 @@
+**Kredi notu sorgulama ve öğrenme** sitesi [kredi7.com](https://kredi7.com/) hoş geldiniz. Yakında burada en uygun kredi, kredi kartı ve kredi notu ile ilgili yapacağımız kodlamayı sunacağız. 
+
+Şuan piyasada yer alan sitelerin hepsi ticari siteler olup kredi hesaplama araçlarını kullansanız dahi size öncelikle para veren bankaları ilk sıraya alıyor daha sonrasında düşük faizli bankaları listeliyor. Ancak kredi7 ile artık reklamsız bir sistem kurulacak, hiç bir bankadan reklam alınmayacak ve alınmamaktadır. Şuan bile [en uygun kredi](https://kredi7.com/en-uygun-kredi/) kategorisinde en uygun kredi ile ilgili yazılar yazılmakta tüketicilere ücretsiz bilgi verilmektedir. 
+
+Kredi hesaplama aracının kodlanması ile sadece krediler değil aynı şekilde kredi kartlarını bile sıralayacaksınız. Ve sıralanan kredi kartları ile ilgili geniş yazılar yazılacak. Şuan çok güzel yazılar yazılmaktadır. Sitemiz her türlü bilgi verecek olup, yatırım, **forex** gibi alanlarda da iddialı olup uzmanlarımız tarafından profesyonel yazılar yazılmaktadır. 
